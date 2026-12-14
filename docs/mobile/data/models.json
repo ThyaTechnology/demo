@@ -190,5 +190,53 @@
         "width": 960,
         "height": 960,
         "postProcessing": "Built-in NMS"
+    },
+    {
+        "uuid": "1ebde179-8da1-5ca0-927d-996b6972cdf4",
+        "name": "YOLO11n · COCO",
+        "type": "coco128",
+        "path": "data/yolo11n.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolo11-coco/resolve/1b314d2e563089f03a04698a8619c3cb37113713/yolo11n.onnx",
+        "sizeBytes": 11289250,
+        "sha256": "b1a053916c9d667d05a53bfb43764a0aabb11dee20795af75b8ce408760685d3",
+        "width": 640,
+        "height": 640,
+        "postProcessing": "Legacy"
+    },
+    {
+        "uuid": "244b2a93-717e-5233-81e4-7e62c2c2635e",
+        "name": "YOLO11n-pose · Human pose",
+        "type": "pose",
+        "path": "data/yolo11n_pose.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolo11-pose/resolve/99296a9f13a2282d3012f294e3c2e4b94b1d20e4/yolo11n_pose.onnx",
+        "sizeBytes": 12197773,
+        "sha256": "0cb2a22b5a78f6dce38a349af7605bee05580372efb5b846cd4a08848a1ea53b",
+        "width": 640,
+        "height": 640,
+        "postProcessing": "Legacy"
+    },
+    {
+        "uuid": "fae3e030-f6d6-5032-95df-5a5f4c0593f3",
+        "name": "YOLO26n · COCO",
+        "type": "coco128",
+        "path": "data/yolo26n.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolo26-coco/resolve/b5406368b885ce8d4e80247b3485db9fd7ddde20/yolo26n.onnx",
+        "sizeBytes": 10353224,
+        "sha256": "7ca4e30da7c335a546a4a190660ca7c682c98eeb71eef3998ba111952a7791d2",
+        "width": 640,
+        "height": 640,
+        "postProcessing": "Legacy"
+    },
+    {
+        "uuid": "ac66577b-12c9-5c4d-8c44-f2dddf282b50",
+        "name": "YOLO26n-pose · Human pose",
+        "type": "pose",
+        "path": "data/yolo26n_pose.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolo26-pose/resolve/c6fadf44fc3bc2670257490a5f7fdf6b16d6b9fc/yolo26n_pose.onnx",
+        "sizeBytes": 12105299,
+        "sha256": "46e5a9412fddca093d318798e1477bdcca6c39e1311aec1d4f69190dff8ef473",
+        "width": 640,
+        "height": 640,
+        "postProcessing": "Legacy"
     }
 ]

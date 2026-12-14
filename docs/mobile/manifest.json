@@ -1,6 +1,6 @@
 {
-    "short_name": "POC ONNX",
-    "name": "Mobile app to run offline object detection.",
+    "short_name": "Thya Tech",
+    "name": "Thya Tech Model Library",
     "icons": [
         {
             "src": "./icon-256.png",
@@ -10,6 +10,6 @@
     ],
     "start_url": ".",
     "display": "standalone",
-    "theme_color": "#06044D",
-    "background_color": "#ffffff"
+    "theme_color": "#0a0b40",
+    "background_color": "#0a0b40"
 }

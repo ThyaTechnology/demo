@@ -1,0 +1,37 @@
+Thya Tech · Model sources and licenses
+
+YOLO11 and YOLO26
+These Ultralytics ONNX files are unchanged copies of the dynamic FP32 exports by unileon-robotics.
+The upstream repositories list AGPL-3.0.
+https://www.gnu.org/licenses/agpl-3.0.html
+https://github.com/ultralytics/ultralytics
+https://docs.ultralytics.com/modes/export/
+
+The street scene is the Ultralytics bus.jpg sample.
+https://github.com/ultralytics/ultralytics/blob/main/ultralytics/assets/bus.jpg
+
+Tracking uses an in-browser implementation of the ByteTrack algorithm by Zhang et al.
+https://arxiv.org/abs/2110.06864
+
+yolo11n.onnx
+https://huggingface.co/unileon-robotics/YOLO11-ONNX/blob/0e2a3f195ae62a25bc038ee9665b8e4ac5b98793/dynamic/yolo11n.onnx
+https://huggingface.co/ThyaTechnology/yolo11-coco/resolve/1b314d2e563089f03a04698a8619c3cb37113713/yolo11n.onnx
+
+yolo11n_pose.onnx
+https://huggingface.co/unileon-robotics/YOLO11-ONNX/blob/0e2a3f195ae62a25bc038ee9665b8e4ac5b98793/dynamic/yolo11n-pose.onnx
+https://huggingface.co/ThyaTechnology/yolo11-pose/resolve/99296a9f13a2282d3012f294e3c2e4b94b1d20e4/yolo11n_pose.onnx
+
+yolo26n.onnx
+https://huggingface.co/unileon-robotics/YOLO26-ONNX/blob/e046fc5125ee6b579f1801f0b6df68a60b949c42/dynamic/yolo26n.onnx
+https://huggingface.co/ThyaTechnology/yolo26-coco/resolve/b5406368b885ce8d4e80247b3485db9fd7ddde20/yolo26n.onnx
+
+yolo26n_pose.onnx
+https://huggingface.co/unileon-robotics/YOLO26-ONNX/blob/e046fc5125ee6b579f1801f0b6df68a60b949c42/dynamic/yolo26n-pose.onnx
+https://huggingface.co/ThyaTechnology/yolo26-pose/resolve/c6fadf44fc3bc2670257490a5f7fdf6b16d6b9fc/yolo26n_pose.onnx
+
+YOLOv5 and YOLOv8
+The previous Thya demo model cards include the original export details, classes, and licensing information.
+https://huggingface.co/ThyaTechnology/yolov5-coco
+https://huggingface.co/ThyaTechnology/yolov5-striga
+https://huggingface.co/ThyaTechnology/yolov8-coco
+https://huggingface.co/ThyaTechnology/yolov8-striga
