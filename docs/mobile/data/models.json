@@ -4,6 +4,9 @@
         "name": "Yolo v5n coco 128",
         "type": "coco128",
         "path": "data/yolov5n_coco128.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov5-coco/resolve/965a036d89faab0710b9e11b9f909be15acf8ae6/yolov5n_coco128.onnx",
+        "sizeBytes": 10818433,
+        "sha256": "db8f0f618dc0e18186fea1a6ded4857575222606704fd7f40b324267f8f88b40",
         "width": 640,
         "height": 640,
         "postProcessing": "Legacy"
@@ -13,6 +16,9 @@
         "name": "Yolo v5n striga",
         "type": "striga",
         "path": "data/yolov5n_striga.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov5-striga/resolve/13ad08e6f7002d5ef2bcc2ff3dd04f5b56f2f789/yolov5n_striga.onnx",
+        "sizeBytes": 10233732,
+        "sha256": "1cce99ecbdaaa9f5147dee6039629a755d347ebf7de10514bb12f9d7dbe20137",
         "width": 640,
         "height": 640,
         "postProcessing": "Legacy"
@@ -22,6 +28,9 @@
         "name": "Yolo v5s coco 128",
         "type": "coco128",
         "path": "data/yolov5s_coco128.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov5-coco/resolve/965a036d89faab0710b9e11b9f909be15acf8ae6/yolov5s_coco128.onnx",
+        "sizeBytes": 36791731,
+        "sha256": "e8ce122258271b545ade2ecc8900c576b3c2158ed681e3f2ae79e702f74c2232",
         "width": 640,
         "height": 640,
         "postProcessing": "Legacy"
@@ -31,6 +40,9 @@
         "name": "Yolo v5s striga",
         "type": "striga",
         "path": "data/yolov5s_striga.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov5-striga/resolve/13ad08e6f7002d5ef2bcc2ff3dd04f5b56f2f789/yolov5s_striga.onnx",
+        "sizeBytes": 36503410,
+        "sha256": "0340a0349d703f63aff129270a538367109e990fe240495269e5d14a00415176",
         "width": 64,
         "height": 64,
         "postProcessing": "Legacy"
@@ -40,6 +52,9 @@
         "name": "Yolo v8n coco 128",
         "type": "coco128",
         "path": "data/yolov8n_coco128.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov8-coco/resolve/b156dea064d77689892a7f4d43681eb7665f6397/yolov8n_coco128.onnx",
+        "sizeBytes": 12823603,
+        "sha256": "7d7ae62c5fd90972f2564315ed2348077b7104e8a8e04b26eaac5cdf593b8440",
         "width": 640,
         "height": 640,
         "postProcessing": "Legacy"
@@ -49,6 +64,9 @@
         "name": "Yolo v8n coco 128 256",
         "type": "coco128",
         "path": "data/yolov8n_coco128_256.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov8-coco/resolve/b156dea064d77689892a7f4d43681eb7665f6397/yolov8n_coco128_256.onnx",
+        "sizeBytes": 12682471,
+        "sha256": "e1db76af297d34493f22852683e3a4a325e3ba61de7d5a2782c167f8b40408b4",
         "width": 256,
         "height": 256,
         "postProcessing": "Legacy"
@@ -58,6 +76,9 @@
         "name": "Yolo v8n striga",
         "type": "striga",
         "path": "data/yolov8n_striga.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov8-striga/resolve/49d9267914a7cca471785d91177a933a92f775d4/yolov8n_striga.onnx",
+        "sizeBytes": 12238902,
+        "sha256": "8944454f770213e4b0e398ea344abaf58333aba3587025f9f10fb7cbad4e6c1f",
         "width": 640,
         "height": 640,
         "postProcessing": "Legacy"
@@ -67,6 +88,9 @@
         "name": "Yolo v8n striga 256",
         "type": "striga",
         "path": "data/yolov8n_striga_256.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov8-striga/resolve/49d9267914a7cca471785d91177a933a92f775d4/yolov8n_striga_256.onnx",
+        "sizeBytes": 12097770,
+        "sha256": "ef232037c413470208ee6986fdd8a08e4ad8f7254105a7e4f2bf0bcf8a955695",
         "width": 256,
         "height": 256,
         "postProcessing": "Legacy"
@@ -76,6 +100,9 @@
         "name": "Yolo v8s coco 128",
         "type": "coco128",
         "path": "data/yolov8s_coco128.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov8-coco/resolve/b156dea064d77689892a7f4d43681eb7665f6397/yolov8s_coco128.onnx",
+        "sizeBytes": 44842253,
+        "sha256": "7755b829306e506f8037f1b61bfaad4c0e0b6490ea136337dc436715a8abf574",
         "width": 640,
         "height": 640,
         "postProcessing": "Legacy"
@@ -85,6 +112,9 @@
         "name": "Yolo v8s striga",
         "type": "striga",
         "path": "data/yolov8s_striga.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov8-striga/resolve/49d9267914a7cca471785d91177a933a92f775d4/yolov8s_striga.onnx",
+        "sizeBytes": 44720272,
+        "sha256": "1a8f30f654192fc89540e331c0460f4fa0a720f62125661938c53fb9a15ff24e",
         "width": 640,
         "height": 640,
         "postProcessing": "Legacy"
@@ -94,6 +124,9 @@
         "name": "Yolo v8n coco 640 (built-in NMS)",
         "type": "coco128",
         "path": "data/yolov8n_coco_640.nms.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov8-coco/resolve/b156dea064d77689892a7f4d43681eb7665f6397/yolov8n_coco_640.nms.onnx",
+        "sizeBytes": 12810432,
+        "sha256": "7dccfa81ab8aeea4d83e5ef4bf8ab9ed8d98913bfd7978efd3dc5c046dd19caa",
         "width": 640,
         "height": 640,
         "postProcessing": "Built-in NMS"
@@ -103,6 +136,9 @@
         "name": "Yolo v8n striga 256 (built-in NMS)",
         "type": "striga",
         "path": "data/yolov8n_striga_256.nms.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov8-striga/resolve/49d9267914a7cca471785d91177a933a92f775d4/yolov8n_striga_256.nms.onnx",
+        "sizeBytes": 12142231,
+        "sha256": "e337aef126ed0b84b12dfd0871313724a97069fc09c4462066e0e4708f9fa05f",
         "width": 256,
         "height": 256,
         "postProcessing": "Built-in NMS"
@@ -112,6 +148,9 @@
         "name": "Yolo v8n striga 320 (built-in NMS)",
         "type": "striga",
         "path": "data/yolov8n_striga_320.nms.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov8-striga/resolve/49d9267914a7cca471785d91177a933a92f775d4/yolov8n_striga_320.nms.onnx",
+        "sizeBytes": 12151303,
+        "sha256": "f7a00b0a820dac6e14be206bfc2c10d713f5adf50b3fe389e7865321a938a5bf",
         "width": 320,
         "height": 320,
         "postProcessing": "Built-in NMS"
@@ -121,6 +160,9 @@
         "name": "Yolo v8n striga 480 (built-in NMS)",
         "type": "striga",
         "path": "data/yolov8n_striga_480.nms.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov8-striga/resolve/49d9267914a7cca471785d91177a933a92f775d4/yolov8n_striga_480.nms.onnx",
+        "sizeBytes": 12182817,
+        "sha256": "20872926120c199fc687a792d4ee2bc242f7dc40fcde108240447ba1063f5302",
         "width": 480,
         "height": 480,
         "postProcessing": "Built-in NMS"
@@ -130,6 +172,9 @@
         "name": "Yolo v8n striga 640 (built-in NMS)",
         "type": "striga",
         "path": "data/yolov8n_striga_640.nms.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov8-striga/resolve/49d9267914a7cca471785d91177a933a92f775d4/yolov8n_striga_640.nms.onnx",
+        "sizeBytes": 12226956,
+        "sha256": "d5b8638939f17c693907e5faf327748dd26436ea24831e513e8084493eea6ce1",
         "width": 640,
         "height": 640,
         "postProcessing": "Built-in NMS"
@@ -139,6 +184,9 @@
         "name": "Yolo v8n striga 960 (built-in NMS)",
         "type": "striga",
         "path": "data/yolov8n_striga_960.nms.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov8-striga/resolve/49d9267914a7cca471785d91177a933a92f775d4/yolov8n_striga_960.nms.onnx",
+        "sizeBytes": 12352979,
+        "sha256": "051e6e65913a812040e9d35a1eca6336bce3221ce4182675266761ba01510fec",
         "width": 960,
         "height": 960,
         "postProcessing": "Built-in NMS"
