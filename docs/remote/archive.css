@@ -1,0 +1,70 @@
+body {
+    color: white;
+    background: #0a0b40 url("../images/background.png") no-repeat center / cover fixed;
+}
+.archive {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px 20px;
+    padding: 14px max(16px, 4vw);
+    border-bottom: 1px solid #414570;
+    background: #0a0b40;
+    text-align: center;
+    line-height: 1.4;
+}
+.archive h1 {
+    margin: 0;
+    font-size: 18px;
+    letter-spacing: -.4px;
+}
+.archive h1 span {
+    display: inline-block;
+    margin-left: 5px;
+    padding: 2px 9px;
+    border-radius: 16px;
+    background: #402942;
+    color: #ffba8c;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0;
+    vertical-align: 2px;
+}
+.archive p { margin: 4px 0 0; color: #d1d4ee; font-size: 14px; }
+.archive a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    justify-self: start;
+    min-height: 44px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+.archive a span { font-size: 18px; }
+.archive .launch {
+    justify-self: end;
+    padding: 0 16px;
+    border-radius: 24px;
+    background: #ff7844;
+    color: #140e2b;
+}
+.archive a:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+.archive a:hover { text-decoration: underline; }
+#root .MuiButton-root.Mui-disabled {
+    background: #323561;
+    border-color: #666990;
+    color: #c1c3df;
+}
+@media (max-width: 860px) {
+    .archive { grid-template-columns: auto 1fr; }
+    .archive div { grid-column: 1/-1; grid-row: 2; padding: 5px 0 3px; }
+    .archive p { max-width: 35ch; margin: 4px auto 0; text-wrap: balance; }
+    .archive .launch { padding: 0 12px; }
+}
+@media (max-width: 370px) {
+    .archive { gap: 8px; }
+    .archive a { font-size: 13px; }
+    .archive .launch { padding: 0 10px; }
+}
