@@ -48,3 +48,28 @@ https://huggingface.co/ThyaTechnology/blazepose-lite
 MediaPipe Tasks Vision 1.4.0 · Apache-2.0
 https://demo.thya-technology.com/mobile/data/MediaPipe-LICENSE.txt
 https://demo.thya-technology.com/mobile/data/MediaPipe-NOTICE.txt
+
+Hands, depth and face models
+Apache License 2.0 · The ONNX export was renamed. All three files retain their original weights.
+
+Hand Landmarker
+https://huggingface.co/litert-community/MediaPipe-HandLandmarker-Full/resolve/74806d5014cdd5bd6ce94a80a0e4e93ae4cf2f9b/hand_landmarker.task
+https://huggingface.co/ThyaTechnology/hand-landmarker/resolve/398b0e0afd7530b20f51fa6a84aa15dabf043fd3/hand_landmarker.task
+
+Depth Anything V2 Small
+https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/4472b7362082ad9968fee890ca0f1e5aca36b93d/onnx/model_uint8.onnx
+https://huggingface.co/ThyaTechnology/depth-anything-v2-small/resolve/b68fdb96c74deb2f3dd6d4b50c3f0494610750c3/depth_anything_v2_small_uint8.onnx
+
+Face Landmarker
+https://huggingface.co/litert-community/MediaPipe-FaceLandmarker/resolve/cfb66f449dc5cb9f8dada3d52174d4cdae1c9ef1/face_landmarker.task
+https://huggingface.co/ThyaTechnology/face-landmarker/resolve/dcb92283de61755203a204f4fb4950198a69d2a1/face_landmarker.task
+
+MediaPipe Hand and Face Landmarker use the same runtime as BlazePose Lite.
+https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker/web_js
+https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker/web_js
+https://github.com/DepthAnything/Depth-Anything-V2
+https://www.apache.org/licenses/LICENSE-2.0
+
+Hand and face sample from Google’s MediaPipe hand landmark tutorial
+https://unsplash.com/photos/mt2fyrdXxzk
+https://storage.googleapis.com/mediapipe-tasks/hand_landmarker/woman_hands.jpg

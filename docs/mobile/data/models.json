@@ -269,5 +269,55 @@
             "sizeBytes": 14754812,
             "sha256": "f576c8eb51efd419e700b13c5802cfb9df1d150e1ada442a73eb1194bb2683e3"
         }
+    },
+    {
+        "uuid": "2967d65b-271a-54ef-9d9c-a4e7e62f3245",
+        "path": "data/hand_landmarker.task",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/hand-landmarker/resolve/398b0e0afd7530b20f51fa6a84aa15dabf043fd3/hand_landmarker.task",
+        "sizeBytes": 7819105,
+        "sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+        "name": "Hand Landmarker",
+        "type": "hands",
+        "width": 224,
+        "height": 224,
+        "postProcessing": "MediaPipe",
+        "runtime": {
+            "uuid": "22af79b6-a630-5721-9789-dc11ff4a27cf",
+            "path": "data/vision_wasm_1_4_0.wasm",
+            "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/blazepose-lite/resolve/6d68d11d530f19ef9bfbf17b91ef9fd6ef8d91ba/vision_wasm_1_4_0.wasm",
+            "sizeBytes": 14754812,
+            "sha256": "f576c8eb51efd419e700b13c5802cfb9df1d150e1ada442a73eb1194bb2683e3"
+        }
+    },
+    {
+        "uuid": "628b6646-4160-5b54-9589-683edef23393",
+        "path": "data/depth_anything_v2_small_uint8.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/depth-anything-v2-small/resolve/b68fdb96c74deb2f3dd6d4b50c3f0494610750c3/depth_anything_v2_small_uint8.onnx",
+        "sizeBytes": 27258801,
+        "sha256": "fcf51f1b230362b28690bb9d1809bf0431f29cad20534e3f589bd7285547f20d",
+        "name": "Depth Anything V2 Small",
+        "type": "depth",
+        "width": 336,
+        "height": 336,
+        "postProcessing": "Relative depth"
+    },
+    {
+        "uuid": "6a16e193-a778-5993-b04f-ed93606a4e83",
+        "path": "data/face_landmarker.task",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/face-landmarker/resolve/dcb92283de61755203a204f4fb4950198a69d2a1/face_landmarker.task",
+        "sizeBytes": 3758596,
+        "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+        "name": "Face Landmarker",
+        "type": "face",
+        "width": 192,
+        "height": 192,
+        "postProcessing": "MediaPipe",
+        "runtime": {
+            "uuid": "22af79b6-a630-5721-9789-dc11ff4a27cf",
+            "path": "data/vision_wasm_1_4_0.wasm",
+            "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/blazepose-lite/resolve/6d68d11d530f19ef9bfbf17b91ef9fd6ef8d91ba/vision_wasm_1_4_0.wasm",
+            "sizeBytes": 14754812,
+            "sha256": "f576c8eb51efd419e700b13c5802cfb9df1d150e1ada442a73eb1194bb2683e3"
+        }
     }
 ]
