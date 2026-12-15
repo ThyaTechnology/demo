@@ -238,5 +238,36 @@
         "width": 640,
         "height": 640,
         "postProcessing": "Legacy"
+    },
+    {
+        "uuid": "cfe0005e-684b-54f7-b6d0-7dad557cb5a7",
+        "path": "data/yolo26n_seg.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolo26-seg/resolve/7eba5f4bf73519a1fd66c40d3b0dcd0a112c82b8/yolo26n_seg.onnx",
+        "sizeBytes": 11502743,
+        "sha256": "66d14cf6d2fbf5e4eca3b98cbfb13ca7141931f74830261038f2fb9dc848b41c",
+        "name": "YOLO26n-seg",
+        "type": "segment",
+        "width": 640,
+        "height": 640,
+        "postProcessing": "Instance masks"
+    },
+    {
+        "uuid": "f4f5abad-13c7-5c6a-89f5-8e153aa56441",
+        "path": "data/pose_landmarker_lite.task",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/blazepose-lite/resolve/6d68d11d530f19ef9bfbf17b91ef9fd6ef8d91ba/pose_landmarker_lite.task",
+        "sizeBytes": 5777746,
+        "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+        "name": "BlazePose Lite",
+        "type": "pose",
+        "width": 256,
+        "height": 256,
+        "postProcessing": "MediaPipe",
+        "runtime": {
+            "uuid": "22af79b6-a630-5721-9789-dc11ff4a27cf",
+            "path": "data/vision_wasm_1_4_0.wasm",
+            "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/blazepose-lite/resolve/6d68d11d530f19ef9bfbf17b91ef9fd6ef8d91ba/vision_wasm_1_4_0.wasm",
+            "sizeBytes": 14754812,
+            "sha256": "f576c8eb51efd419e700b13c5802cfb9df1d150e1ada442a73eb1194bb2683e3"
+        }
     }
 ]

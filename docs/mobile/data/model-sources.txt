@@ -35,3 +35,16 @@ https://huggingface.co/ThyaTechnology/yolov5-coco
 https://huggingface.co/ThyaTechnology/yolov5-striga
 https://huggingface.co/ThyaTechnology/yolov8-coco
 https://huggingface.co/ThyaTechnology/yolov8-striga
+
+YOLO26n-seg · COCO instance segmentation
+https://huggingface.co/unileon-robotics/YOLO26-ONNX/blob/e046fc5125ee6b579f1801f0b6df68a60b949c42/dynamic/yolo26n-seg.onnx
+https://huggingface.co/ThyaTechnology/yolo26-seg
+Ultralytics YOLO26 · AGPL-3.0
+
+BlazePose Lite · MediaPipe
+https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task
+https://huggingface.co/litert-community/MediaPipe-PoseLandmarker-Lite/blob/105f65fd3484e46a25fe517a3722932d4392083c/pose_landmarker_lite.task
+https://huggingface.co/ThyaTechnology/blazepose-lite
+MediaPipe Tasks Vision 1.4.0 · Apache-2.0
+https://demo.thya-technology.com/mobile/data/MediaPipe-LICENSE.txt
+https://demo.thya-technology.com/mobile/data/MediaPipe-NOTICE.txt
