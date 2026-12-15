@@ -396,5 +396,25 @@
             "sizeBytes": 64436048,
             "sha256": "0c4726eca71e179cce324a4879e57921732a11829fd8e692644a08e646abda7e"
         }
+    },
+    {
+        "uuid": "40d74111-d3d6-5e1c-9566-d4161a97457e",
+        "path": "data/instanthmr_medium_fit1.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/instanthmr/resolve/52023333f967603b9c5d1eff080cd71f36450084/instanthmr_medium_fit1.onnx",
+        "sizeBytes": 83207967,
+        "sha256": "d150bc9cd15453128dec88595b0beed7fed517e3c31b97b21754e19a409f808f",
+        "name": "InstantHMR",
+        "type": "body3d",
+        "width": 288,
+        "height": 288,
+        "postProcessing": "MHR",
+        "detectorUuid": "fae3e030-f6d6-5032-95df-5a5f4c0593f3",
+        "runtime": {
+            "uuid": "736557a0-eb31-567e-bf3e-4153d5ce4487",
+            "path": "data/mhr_body_mesh.onnx",
+            "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/instanthmr/resolve/52023333f967603b9c5d1eff080cd71f36450084/mhr_body_mesh.onnx",
+            "sizeBytes": 12529282,
+            "sha256": "df2e7b124eb3f3a94d17a28a49fa88f11b5b5f0bafa4904565fc4d3080d726ce"
+        }
     }
 ]

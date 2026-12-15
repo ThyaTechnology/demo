@@ -1,0 +1,2 @@
+# ONNX graphs can start with long runs of text. Keep their bytes intact on checkout.
+docs/mobile/data/*.onnx binary

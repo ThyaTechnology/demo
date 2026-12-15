@@ -110,3 +110,19 @@ https://huggingface.co/Xenova/clipseg-rd64-refined/blob/924dc94f85f58739f353f942
 https://github.com/timojl/clipseg/blob/master/LICENSE
 https://huggingface.co/ThyaTechnology/clipseg-rd64/tree/5471d74f92a3a5ea29eee9f98e5c2f8f3cbe4a5d
 https://www.apache.org/licenses/LICENSE-2.0
+
+3D Body · InstantHMR Medium Commercial Fit1 and Momentum Human Rig
+The two ONNX graphs and their derivatives are subject to the SAM License.
+The full agreement is included in instanthmr-license.txt.
+https://huggingface.co/ThyaTechnology/instanthmr/tree/52023333f967603b9c5d1eff080cd71f36450084
+https://huggingface.co/momolesang/InstantHMR/tree/fcde80ffe1181c946ef99251484c80083e8faede
+https://github.com/Naturalpad-studio/InstantHMR
+https://github.com/facebookresearch/MHR
+https://arxiv.org/abs/2611.09195
+
+instanthmr_medium_fit1.onnx uses the commercial Fit1 checkpoint, with
+float32 computation and large weights stored in float16. mhr_body_mesh.onnx
+exposes the original face indices as an additional output. YOLO26n from Boxes
+supplies the person crop. The preview uses a reconstruction from the
+Ultralytics bus.jpg sample. The output estimates the body surface and pose.
+It does not measure the body or reproduce clothing and hidden details.
