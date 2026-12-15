@@ -73,3 +73,40 @@ https://www.apache.org/licenses/LICENSE-2.0
 Hand and face sample from Google’s MediaPipe hand landmark tutorial
 https://unsplash.com/photos/mt2fyrdXxzk
 https://storage.googleapis.com/mediapipe-tasks/hand_landmarker/woman_hands.jpg
+
+Text prompts for Boxes and Masks
+License notices are included in open-model-licenses.txt alongside this file.
+
+YOLOE-26n · yoloe26n_open.onnx · AGPL-3.0
+Thya adapted the Ultralytics YOLOE-26n prompt-free segmentation checkpoint for
+512 px input. This experimental export uses kernel ridge regression fitted on
+the 4,585 checkpoint labels to predict the three detection heads’ classifier
+weights and biases from CLIP embeddings. Results can differ from standard
+YOLOE text prompts. Both tasks use the same file. No user data went into the fit.
+https://github.com/ultralytics/assets/releases/download/v8.4.0/yoloe-26n-seg-pf.pt
+https://docs.ultralytics.com/models/yoloe/
+https://github.com/THU-MIG/yoloe
+https://huggingface.co/ThyaTechnology/yoloe-26n-open/tree/43a9d1abc1dbf26e63a77836a9ddd96d9dbd7d75
+
+YOLO-World v2 S · yolov8s_worldv2.onnx · AGPL-3.0
+Thya changed the ONNX IR version to 8 for ONNX Runtime Web 1.15.1 and checked
+the resulting graph. The operator graph and model parameters are unchanged.
+https://huggingface.co/Instemic/yolo-world-onnx/blob/7e1d02c9467c32b141df81890737490764776785/yolov8s-worldv2.onnx
+https://github.com/AILab-CVC/YOLO-World
+https://huggingface.co/ThyaTechnology/yolov8s-worldv2/tree/cacf020189ef18aeda5e428d5242d2027a9ecbb0
+
+CLIP ViT-B/32 · clip_text_int8.onnx and clip-merges.json · MIT
+YOLOE and YOLO-World share the quantized text model from Xenova. All three
+models use the byte-pair merge list extracted from tokenizer.json.
+https://huggingface.co/Xenova/clip-vit-base-patch32/tree/6b7c523703ae26e39be4b03774966f8571c7f523
+https://github.com/openai/CLIP/blob/main/LICENSE
+
+CLIPSeg RD64 refined · clipseg_text.onnx and clipseg_mask.onnx
+Thya split Xenova’s quantized ONNX export after the text projection so both
+files can be downloaded individually. The original CIDAS model card lists
+Apache-2.0. The upstream implementation by Lüddecke and Ecker uses MIT.
+https://huggingface.co/CIDAS/clipseg-rd64-refined
+https://huggingface.co/Xenova/clipseg-rd64-refined/blob/924dc94f85f58739f353f94258b33bc47eae4862/onnx/model_quantized.onnx
+https://github.com/timojl/clipseg/blob/master/LICENSE
+https://huggingface.co/ThyaTechnology/clipseg-rd64/tree/5471d74f92a3a5ea29eee9f98e5c2f8f3cbe4a5d
+https://www.apache.org/licenses/LICENSE-2.0

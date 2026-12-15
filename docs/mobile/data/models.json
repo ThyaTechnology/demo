@@ -319,5 +319,82 @@
             "sizeBytes": 14754812,
             "sha256": "f576c8eb51efd419e700b13c5802cfb9df1d150e1ada442a73eb1194bb2683e3"
         }
+    },
+    {
+        "uuid": "dcc02980-0ef0-5589-804a-b5ad3905ab78",
+        "path": "data/yoloe26n_open.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yoloe-26n-open/resolve/43a9d1abc1dbf26e63a77836a9ddd96d9dbd7d75/yoloe26n_open.onnx",
+        "sizeBytes": 24874701,
+        "sha256": "b443d58ad2b256496722e44c110daae7e4faacc750aa99d9cf43bda8fbb35e76",
+        "name": "YOLOE-26n",
+        "type": "openBoxes",
+        "postProcessing": "YOLOE",
+        "width": 512,
+        "height": 512,
+        "runtime": {
+            "uuid": "370b4c8a-f506-5847-abc7-ccdb23ccd6e3",
+            "path": "data/clip_text_int8.onnx",
+            "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yoloe-26n-open/resolve/43a9d1abc1dbf26e63a77836a9ddd96d9dbd7d75/clip_text_int8.onnx",
+            "sizeBytes": 64070791,
+            "sha256": "18845f2ccc35223bb7fec403383a131154b11ac0918df25cf51986df5efd3a21"
+        }
+    },
+    {
+        "uuid": "35fc3d68-eada-510e-876f-337057dd9ac0",
+        "path": "data/yolov8s_worldv2.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yolov8s-worldv2/resolve/cacf020189ef18aeda5e428d5242d2027a9ecbb0/yolov8s_worldv2.onnx",
+        "sizeBytes": 51142204,
+        "sha256": "3ea90f0819731f4e7ad3297c572c24dce235668fbaea6e8e19db90fda4e5038f",
+        "name": "YOLO-World v2 S",
+        "type": "openBoxes",
+        "postProcessing": "YOLO-World",
+        "width": 512,
+        "height": 512,
+        "runtime": {
+            "uuid": "370b4c8a-f506-5847-abc7-ccdb23ccd6e3",
+            "path": "data/clip_text_int8.onnx",
+            "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yoloe-26n-open/resolve/43a9d1abc1dbf26e63a77836a9ddd96d9dbd7d75/clip_text_int8.onnx",
+            "sizeBytes": 64070791,
+            "sha256": "18845f2ccc35223bb7fec403383a131154b11ac0918df25cf51986df5efd3a21"
+        }
+    },
+    {
+        "uuid": "9335693b-da2a-5546-ae67-158c887c1d62",
+        "path": "data/yoloe26n_open.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yoloe-26n-open/resolve/43a9d1abc1dbf26e63a77836a9ddd96d9dbd7d75/yoloe26n_open.onnx",
+        "sizeBytes": 24874701,
+        "sha256": "b443d58ad2b256496722e44c110daae7e4faacc750aa99d9cf43bda8fbb35e76",
+        "name": "YOLOE-26n",
+        "type": "openMasks",
+        "postProcessing": "YOLOE",
+        "width": 512,
+        "height": 512,
+        "runtime": {
+            "uuid": "370b4c8a-f506-5847-abc7-ccdb23ccd6e3",
+            "path": "data/clip_text_int8.onnx",
+            "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/yoloe-26n-open/resolve/43a9d1abc1dbf26e63a77836a9ddd96d9dbd7d75/clip_text_int8.onnx",
+            "sizeBytes": 64070791,
+            "sha256": "18845f2ccc35223bb7fec403383a131154b11ac0918df25cf51986df5efd3a21"
+        },
+        "weightsUuid": "dcc02980-0ef0-5589-804a-b5ad3905ab78"
+    },
+    {
+        "uuid": "219d934f-e8f6-581d-a30c-325f7bc2dbf9",
+        "path": "data/clipseg_mask.onnx",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/clipseg-rd64/resolve/5471d74f92a3a5ea29eee9f98e5c2f8f3cbe4a5d/clipseg_mask.onnx",
+        "sizeBytes": 74445954,
+        "sha256": "4fc0fa8acf36ba37e1d8706e1c8d312e2d1e627d091e80da076621a7163b54dc",
+        "name": "CLIPSeg RD64",
+        "type": "openMasks",
+        "postProcessing": "CLIPSeg",
+        "width": 352,
+        "height": 352,
+        "runtime": {
+            "uuid": "0c7e4e4a-b6db-5688-a4d7-1b9fb3a9479b",
+            "path": "data/clipseg_text.onnx",
+            "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/clipseg-rd64/resolve/5471d74f92a3a5ea29eee9f98e5c2f8f3cbe4a5d/clipseg_text.onnx",
+            "sizeBytes": 64436048,
+            "sha256": "0c4726eca71e179cce324a4879e57921732a11829fd8e692644a08e646abda7e"
+        }
     }
 ]
