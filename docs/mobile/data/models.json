@@ -416,5 +416,24 @@
             "sizeBytes": 12529282,
             "sha256": "df2e7b124eb3f3a94d17a28a49fa88f11b5b5f0bafa4904565fc4d3080d726ce"
         }
+    },
+    {
+        "uuid": "17f956df-74a5-433c-9092-588f77eef1e3",
+        "path": "data/interactive_segmentation.task",
+        "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/magictouch/resolve/1c14313ecbb756b8fe1bd30c9b3f30557240e94c/interactive_segmentation.task",
+        "sizeBytes": 30525312,
+        "sha256": "38431bc66b883404e8397f74c3579404315b9b52b04a46c6346fe906a7309b03",
+        "name": "MagicTouch",
+        "type": "interactive",
+        "width": 768,
+        "height": 768,
+        "postProcessing": "MagicTouch",
+        "runtime": {
+            "uuid": "22af79b6-a630-5721-9789-dc11ff4a27cf",
+            "path": "data/vision_wasm_1_4_0.wasm",
+            "huggingFaceUrl": "https://huggingface.co/ThyaTechnology/blazepose-lite/resolve/6d68d11d530f19ef9bfbf17b91ef9fd6ef8d91ba/vision_wasm_1_4_0.wasm",
+            "sizeBytes": 14754812,
+            "sha256": "f576c8eb51efd419e700b13c5802cfb9df1d150e1ada442a73eb1194bb2683e3"
+        }
     }
 ]

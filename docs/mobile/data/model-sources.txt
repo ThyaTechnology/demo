@@ -126,3 +126,9 @@ exposes the original face indices as an additional output. YOLO26n from Boxes
 supplies the person crop. The preview uses a reconstruction from the
 Ultralytics bus.jpg sample. The output estimates the body surface and pose.
 It does not measure the body or reproduce clothing and hidden details.
+
+MagicTouch · Interactive Segmenter
+The 768 × 768 INT8 encoder and decoder are unchanged from the Google MediaPipe bundle.
+https://huggingface.co/litert-community/MediaPipe-InteractiveSegmenter-MagicTouch/tree/61de3ef0dcf18e1ad21636bb206439dff5cf516d
+https://huggingface.co/ThyaTechnology/magictouch
+The model is distributed under Apache 2.0. See magictouch-license.txt.
